@@ -1,10 +1,10 @@
 {
     "logs": [
         {
-            "outputFile": "es.mjsplayground.pmdm.desarrollo.cuaderno.app-mergeDebugResources-36:/values-v30/values-v30.xml",
+            "outputFile": "es.mjsplayground.pmdm.desarrollo.cuaderno.app-mergeDebugResources-37:/values-v30/values-v30.xml",
             "map": [
                 {
-                    "source": "C:\\Users\\adalmauvil\\.gradle\\caches\\9.4.1\\transforms\\770dae017f68904ecf91ed1fdc167495\\transformed\\material3\\res\\values-v30\\values-v30.xml",
+                    "source": "C:\\Users\\adalmauvil\\.gradle\\caches\\9.4.1\\transforms\\d298b096c1065ab35d028123b708f4d6\\transformed\\material3\\res\\values-v30\\values-v30.xml",
                     "from": {
                         "startLines": "2",
                         "startColumns": "4",
