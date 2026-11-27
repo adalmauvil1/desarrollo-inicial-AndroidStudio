@@ -1,0 +1,10 @@
+[
+    {
+        "merged": "es.mjsplayground.pmdm.desarrollo.cuaderno.app-debug-38:/drawable_ic_app.xml.flat",
+        "source": "es.mjsplayground.pmdm.desarrollo.cuaderno.app-main-40:/drawable/ic_app.xml"
+    },
+    {
+        "merged": "es.mjsplayground.pmdm.desarrollo.cuaderno.app-debug-38:/xml_data_extraction_rules.xml.flat",
+        "source": "es.mjsplayground.pmdm.desarrollo.cuaderno.app-main-40:/xml/data_extraction_rules.xml"
+    }
+]
